@@ -1,0 +1,79 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #4facfe, #e6f2f3, #e7f0f1);
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    background-color: #0c66b5;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    padding: 10px 0;
+}
+
+
+.container {
+    max-width: 1320px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 0 px;
+    
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-img {
+    width: 50px; /* Размер книги */
+    height: auto;
+}
+
+.site-title {
+    font-weight: bold;
+    color: #d7e8f0;
+}
+
+
+.lang {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #5284b6; 
+    padding: 5px 15px;
+    border-radius: 20px;
+}
+
+
+.lang-icon {
+    width: 20px;  
+    height: 20px;
+    object-fit: contain;
+}
+
+.lang-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #faf1f1;
+    font-weight: bold;
+    font-size: 10px;
+}
+
+.lang-btn.active {
+    color: #4facfe; 
+}
+
+.lang-separator {
+    color: #ffffff;
+    opacity: 0.5;
+}
