@@ -1,0 +1,383 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #5284b6, #a7c2ed,#f3f8fb, #f3f8fb, #f3f8fb);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.header {
+    background-color: #055296;
+    box-shadow: 0 5px 5px rgba(68, 80, 210, 0.376);
+    padding: 10px 0;
+}
+
+
+.container {
+    max-width: 1370px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 0 px;
+    
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-img {
+    width: 50px; 
+    height: auto;
+}
+
+.site-title {
+    font-weight: bold;
+    color: #f3f8fb;
+}
+
+
+.lang {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #0444f4; 
+    padding: 5px 15px;
+    border-radius: 20px;
+}
+
+
+.lang-icon {
+    width: 20px;  
+    height: 20px;
+    object-fit: contain;
+}
+
+.lang-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #faf1f1;
+    font-weight: bold;
+    font-size: 10px;
+}
+
+.lang-btn.active {
+    color: #4facfe; 
+}
+
+.lang-separator {
+    color: #ffffff;
+    opacity: 0.5;
+}
+
+
+
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.fade-in { animation: fadeInLeft 2s ease-out forwards; }
+.fade-in-delay { animation: fadeInLeft 2s ease-out 0.6s forwards; opacity: 0; }
+.fade-in-delay-more { animation: fadeInLeft 2s ease-out 1s forwards; opacity: 0; }
+.fade-in {
+    animation: fadeInLeft 2.0s ease-out forwards; 
+}
+.fade-in-delay {
+
+    animation: fadeInLeft 2.5s ease-out 0.6s forwards;
+    opacity: 0; 
+}
+.fade-in-delay-more {
+    animation: fadeInLeft 1.5s ease-out 1s forwards;
+    opacity: 0;
+}
+
+.lang-switcher {
+    display: flex;          
+    align-items: center;    
+    gap: 10px;            
+    background: #5284b6;   
+    padding: 5px 15px;     
+    border-radius: 20px;    
+}
+.lang-icon {
+    width: 30px;
+    height: 30px;
+    display: block;
+}
+.lang-switcher button {
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    opacity: 0.7;
+}
+
+.lang-switcher button.active {
+    opacity: 1;
+    text-decoration: underline;
+}
+.hero {
+    
+    min-height: calc(100vh - 70px); 
+    display: flex;
+    align-items: center; 
+    padding: 80px 0;
+}
+.hero-container {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    width: 100%;
+}
+.hero-content {
+    flex: 1;
+    max-width: 650px;
+    margin-left: 100px; 
+}
+
+
+.hero-bg-rect {
+    position: absolute;
+    left: 0;
+    top: 15%;
+    width: 700px; 
+    height: 90px; 
+    background-color: #436394;
+    z-index: 0;
+}
+
+.hero-container {
+    position: relative;
+    z-index: 1; 
+}
+
+.hero-title {
+    font-size: 28px;
+    color: #ffffff;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-left: 5px; 
+    line-height: 1.1;
+}
+
+.hero-text {
+    margin-left: 30px; 
+    max-width: 550px; 
+    font-size: 18px;
+    line-height: 1.6; 
+    color: #444;      
+    text-align: left; 
+    position: relative;
+    z-index: 2;
+    margin-top: 80px;
+    margin-bottom: 1000px;
+}
+.hero-decor {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    margin-top: -690px; 
+    margin-left: 10px;
+    position: relative;
+    z-index: 1; 
+}
+
+
+.rectangles-img {
+    pointer-events: none;
+    max-width: 650px;
+    height: auto;
+    opacity: 0.3; 
+}
+
+
+.hero-line-bg {
+    top: 400px;
+    position: absolute;
+    left: 0;
+    width: 100%;
+    z-index: 1; 
+    pointer-events: none; 
+}
+
+.hero-line-bg img {
+    width: 100%;
+    height: auto;
+    opacity: 0.6; 
+}
+
+
+.hero-container {
+    position: relative;
+    z-index: 2; 
+}
+
+
+.hero-title {
+    position: relative;
+    z-index: 3;
+}
+
+.video-widget {
+    position: absolute;
+    bottom: 80px; 
+    left: 20px;   
+    width: 700px; 
+    height: 700px;z-index: 5;   
+    position: absolute;
+    z-index: 5;
+    pointer-events: none;  
+}
+
+
+.video-widget video {
+    position: absolute; 
+    top: 680px;
+    left: -100px;
+    width: 100%;
+    height: 100%;
+    transition: opacity 1.5s ease-in-out; 
+    object-fit: contain; 
+    
+}
+
+
+.video-active {
+    opacity: 1;
+}
+
+.video-hidden {
+    opacity: 0;
+}
+
+.footer{
+    background-color: #055296;
+    width: 100%;
+    padding: 35px 0;
+    margin-top: auto;
+}
+
+.hero-actions-right {
+    position: absolute;
+    right: 40px;
+    top: 70%;
+    transform: translateY(-50%);
+    width: 500px; 
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+}
+
+
+.main-arrows-decor {
+    position: absolute;
+    width: 100%;
+    height: auto;
+    z-index: -1; 
+    pointer-events: none;
+}
+
+
+.actions-column {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    justify-content: space-between; 
+}
+
+
+.support-group {
+    align-self: flex-start;
+    margin-left: -100px;
+    margin-top: 10px; 
+    
+}
+
+.support-label {
+    font-size: 18px;
+    color: #055296;
+    font-weight: bold;
+}
+
+
+.auth-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    margin-right: 250px;  
+    margin-top: 0px;
+    gap: 150px;
+}
+
+.auth-helper-text {
+    margin-right: -360px;
+    font-size: 16px;
+    color: #436394;
+    font-weight: bold;
+}
+
+.login-button-main {
+    background-color: #055296;
+    color: white !important;
+    padding: 12px 45px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+    box-shadow: 0 4px 15px rgba(5, 82, 150, 0.3);
+    transition: 0.3s;
+}
+
+.login-button-main:hover {
+    background-color: #0f0439;
+    transform: scale(1.05);
+}
+
+.whatsapp-section {
+    align-items: center;
+    align-self: flex-end;
+    margin-right: -80px;
+    margin-top: 20px;
+    
+}
+
+.whatsapp-icon {
+    margin-top: 80px;
+    align-items: center;
+   
+    width: 60px;
+    height: 60px;
+    filter: drop-shadow(0 4px 10px rgba(0,0,0,0.1));
+}
+.whatsapp-tooltip{
+    font-size: 12px;
+    color: #055296;
+    font-weight: bold;
+    margin-top: 5px;
+    margin-right: -10px;
+}
+
+.video-widget {
+    pointer-events: none;
+}
